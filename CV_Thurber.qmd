@@ -69,10 +69,9 @@ validate-yaml: false
 
 - 2026. ["Nonviolent Protest Across Ethnic Divides: Pakistan’s Pashtun Tahafuz and Lawyers’ Movements,"](https://doi.org/10.1177/01925121261438409) with Ahmadullah Archiwal. *International Political Science Review*.
 
-- 2026. ["Resistance is Not Futile: Rethinking Ethnicity, Tactics, and Outcomes in Civil Conflicts,"](https://doi.org/10.1093/jopres/xjaf009) with Robert Tanner Bivens. *Journal of Peace Research*.
+- 2026. ["Resistance is Not Futile: Rethinking Ethnicity, Tactics, and Outcomes in Civil Conflicts,"](https://doi.org/10.1093/jopres/xjaf009) with Robert Tanner Bivens. *Journal of Peace Research* 63 (1): 28-40.
 
 - 2025. ["How Civil Resistance Improves Inclusive Democracy,"](https://doi.org/10.1017/S1537592724000999) with Subindra Bogati,  Titik Firawati, and Jonathan Pinckney. *Perspectives on Politics* 23 (5): 552-569.
-
 
 - 2024. ["From Doctrine to Detonation: Ideology, Organization, and Terrorism in Mass Dissident Campaigns,"](https://doi.org/10.1177/00223433221135) with Margherita Belgioioso. *Journal of Peace Research* 61 (3): 333-350.
 
